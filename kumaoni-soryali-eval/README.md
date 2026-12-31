@@ -71,6 +71,7 @@ Prediction JSONL format (one JSON object per line):
 Native **Kumaoni** (Soryali, Almoriya, Danpuriya, Johari) and **Garhwali** speakers, linguists, and researchers are warmly invited to suggest rubric refinements, flag regional variants, or contribute additional community items via GitHub issues/PRs.
 
 - **Web & Live Overview:** https://bugyal.in
+- **AIKosh (IndiaAI):** https://aikosh.indiaai.gov.in/web/datasets/details/kumaoni_soryali_almoriya_eval_rubric_and_sample_benchmark.html
 - **GitHub:** https://github.com/pank-bhatt/Bugyal
 - **LinkedIn:** https://www.linkedin.com/in/pankbhatt
 - **Email:** `pankajbhatt88@gmail.com`

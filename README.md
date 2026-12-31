@@ -4,6 +4,7 @@
 *Kumaoni (Soryali & Almoriya) Live · Garhwali Coming Next · Built with Gemma.*
 
 🌐 **Explore live overview & benchmarks:** [bugyal.in](https://bugyal.in)  
+🇮🇳 **AIKosh (IndiaAI Dataset Page):** [aikosh.indiaai.gov.in — Kumaoni Eval Rubric & Benchmark](https://aikosh.indiaai.gov.in/web/datasets/details/kumaoni_soryali_almoriya_eval_rubric_and_sample_benchmark.html)  
 📬 **Private Beta & Garhwali Early Access:** Request an invite at [bugyal.in/#waitlist](https://bugyal.in/#waitlist)
 
 ---
