@@ -87,6 +87,6 @@ Native **Kumaoni** (Soryali, Almoriya, Johari, Danpuriya) and **Garhwali** speak
 ## License
 
 - **Rubrics, documentation, and sample benchmark data:** [CC BY 4.0](LICENSE)
-- **Scoring scripts and code:** [MIT License](LICENSE)
+- **Scoring scripts and code:** [MIT License](kumaoni-soryali-eval/scripts/LICENSE)
 
 *Created by Pankaj Bhatt · Independent Open-Research Initiative for Uttarakhand.*
