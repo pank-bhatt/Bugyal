@@ -1,0 +1,56 @@
+{
+  "dataset_name": "Kumaoni Soryali Almoriya Eval Rubric and Sample Benchmark",
+  "version": "1.0",
+  "short_description": "Open evaluation rubric and 25-item sample benchmark for Kumaoni (Soryali & Almoriya) testing dialect fidelity, Hindi drift, grammar, and Uttarakhand heritage.",
+  "short_description_char_count": 158,
+  "detailed_description": "An independent, non-commercial open-research evaluation kit for Kumaoni (ISO 639-3: kfy), covering both Soryali (Eastern / Pithoragarh) and Almoriya (Central / Almora) varieties. Includes (1) a comprehensive linguistic evaluation rubric with dialect feature tables, Standard Hindi calque checks, cross-language drift taxonomy (Nepali/Maithili/Bhojpuri), the authentic Kumaoni ablative-comparative 'है/हैं' exception, pro-drop (OPR) guidance, and a 0-2 human-rater guide for crowdsourced speech/text auditing; (2) a curated 25-item sample benchmark (5 items each across grammar, vocabulary, sentence formation, cultural knowledge, and translation) in both UTF-8 JSONL and CSV formats with zero PII; and (3) a standalone Python 3 standard-library scorer. Created by Pankaj Bhatt (Bugyal.in) with guidance from Sor Valley Soryali native-speaker elders to complement Uttarakhand's Bhasha AI and BHASHINI Bhashadaan efforts.",
+  "license": "CC-BY-4.0 (dataset & rubric); MIT (scoring script)",
+  "visibility": "Open",
+  "sector": "Language & Culture / Education / Public Digital Infrastructure",
+  "task_categories": [
+    "Text Evaluation / Benchmarking",
+    "Machine Translation",
+    "Natural Language Understanding",
+    "Low-Resource Language Preservation"
+  ],
+  "languages": [
+    "Kumaoni (kfy - Soryali & Almoriya)",
+    "Hindi (hi)",
+    "English (en)"
+  ],
+  "tags": [
+    "kumaoni",
+    "soryali",
+    "almoriya",
+    "pahadi",
+    "uttarakhand",
+    "low-resource-nlp",
+    "evaluation-rubric",
+    "benchmark",
+    "dialect-fidelity",
+    "bhashini"
+  ],
+  "files_to_upload": [
+    "README.md",
+    "EVALUATION_RUBRIC.md",
+    "data/sample_benchmark_25.csv",
+    "data/sample_benchmark_25.jsonl",
+    "scripts/score_sample.py",
+    "LICENSE"
+  ],
+  "maintainer": {
+    "name": "Pankaj Bhatt",
+    "initiative": "Bugyal.in (Independent Open-Research Initiative)",
+    "email": "pankajbhatt88@gmail.com",
+    "website": "https://bugyal.in",
+    "github": "https://github.com/pank-bhatt/Bugyal/tree/main/kumaoni-soryali-eval",
+    "linkedin": "https://www.linkedin.com/in/pankbhatt"
+  },
+  "dpdp_and_compliance": {
+    "contains_pii": false,
+    "contains_personal_audio": false,
+    "data_origin": "Original curated linguistic benchmark items and publicly known Uttarakhand heritage facts",
+    "notes": "Zero personal data, zero user chat logs, zero scraped private content."
+  },
+  "aikosh_onboarding_note": "On aikosh.indiaai.gov.in, sign up as Individual -> Contributor (if moderation requests organization onboarding for public publishing, coordinate via a partner research/academic body such as Uttarakhand Bhasha Sansthan or SRHU). Short description is strictly <= 160 chars."
+}

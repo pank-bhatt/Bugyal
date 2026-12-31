@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this evaluation rubric or sample benchmark, please cite it as below."
+title: "Kumaoni (Soryali & Almoriya) Open Evaluation Rubric and Sample Benchmark"
+version: "1.0.0"
+date-released: "2026-12-31"
+authors:
+  - family-names: "Bhatt"
+    given-names: "Pankaj"
+    email: "pankajbhatt88@gmail.com"
+    website: "https://bugyal.in"
+repository-code: "https://github.com/pank-bhatt/Bugyal/tree/main/kumaoni-soryali-eval"
+url: "https://bugyal.in"
+license: "CC-BY-4.0"
+keywords:
+  - kumaoni
+  - soryali
+  - almoriya
+  - pahadi
+  - uttarakhand
+  - low-resource-nlp
+  - evaluation-rubric
+  - benchmark
+  - dialect-fidelity
